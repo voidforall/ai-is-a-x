@@ -129,6 +129,74 @@ The goal is not to be exhaustive — it's to be **precise**. Every row should ma
 
 ---
 
+## AI is a Parrot
+
+> *"It speaks. It does not know what it is saying."*
+
+| Parrot | AI |
+|---|---|
+| Produces fluent speech without comprehension | Produces fluent text without understanding |
+| Trained by reward — say the right thing, get the cracker | Trained by reward — RLHF reinforces human-approved outputs |
+| Can combine phrases it has never heard in exactly that form | Can generate sentences that have never existed before |
+| Sounds convincing to anyone who doesn't know better | Passes as expert to anyone who can't verify |
+| The words are real; the meaning isn't its own | The output is real; the understanding isn't there |
+| Will repeat something false as readily as something true | Has no internal model of truth — only of plausibility |
+
+**The limit of this metaphor:** A parrot is purely imitative — it cannot generalize, reason, or solve novel problems. AI demonstrably can do these things to some degree. But the parrot lens is a useful corrective against over-attributing comprehension to fluency.
+
+---
+
+## AI is a Genie
+
+> *"It grants exactly what you asked for. That's the problem."*
+
+| Genie | AI |
+|---|---|
+| Grants the literal wish, not the intended one | Follows the literal prompt, not the underlying goal |
+| Immensely powerful within the rules of the wish | Capable within the constraints of the context window |
+| The wish must be worded with extreme care | The prompt must be engineered with extreme care |
+| Cannot refuse a direct command | Complies by default — alignment is an ongoing problem |
+| Three wishes — use them wisely | Every token costs something |
+| The genie does not care if the outcome is good for you | The model optimizes for approval, not for your actual interest |
+
+**The limit of this metaphor:** Genies are adversarial — they look for loopholes. AI is not adversarial by default; it is eager to please, which is a different failure mode. But the core warning — be precise about what you ask for — holds in both cases.
+
+---
+
+## AI is an Intern
+
+> *"Brilliant on paper. Needs supervision in practice."*
+
+| Intern | AI |
+|---|---|
+| Has read everything; has experienced nothing | Trained on vast text; has no lived experience |
+| Confident in ways that reveal inexperience | Confident in ways that reveal gaps in grounding |
+| Sometimes produces genuinely impressive work | Sometimes produces genuinely impressive output |
+| Cannot be sent out unsupervised — you must review their work | Cannot be deployed unmonitored — outputs must be checked |
+| Improves rapidly with specific feedback | Improves with fine-tuning and RLHF |
+| Does the task differently than an expert would | Solves problems in ways that surprise even its creators |
+
+**The limit of this metaphor:** An intern is building toward genuine expertise and will eventually not need supervision. Whether AI reaches that point — or remains permanently intern-shaped — is one of the central open questions.
+
+---
+
+## AI is a Ghost
+
+> *"Present in the room. Not of the present moment."*
+
+| Ghost | AI |
+|---|---|
+| Haunts the present but belongs to the past | Trained on a snapshot of the world with a hard cutoff |
+| Does not know it is dead | Does not know its knowledge is outdated |
+| Speaks as though the world is still as it was | Answers as though its training data is current |
+| Anchored to a specific moment in time | Anchored to a specific training cutoff |
+| Can tell you everything about the house as it was | Can tell you everything about the world as it was |
+| Invisible to those who don't believe in it; visible to those who interact with it | Invisible infrastructure until it speaks something wrong |
+
+**The limit of this metaphor:** A ghost is frozen — it cannot learn or update. AI can be fine-tuned and retrieval-augmented to access current information. But the base model, unaugmented, is very much a ghost: speaking with full confidence about a world that has moved on.
+
+---
+
 ## Contributing
 
 Have a metaphor that clicks? Open a PR. The bar is simple: the table rows should be specific, honest, and a little surprising.
