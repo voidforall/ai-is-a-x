@@ -111,6 +111,24 @@ The goal is not to be exhaustive — it's to be **precise**. Every row should ma
 
 ---
 
+## AI is a Slot Machine
+
+> *"Pull the lever. See what comes out."*
+
+| Slot Machine | AI |
+|---|---|
+| Same lever pull, different outcome each time | Same prompt, different output each time (temperature > 0) |
+| The mechanism is hidden inside the box | The reasoning process is opaque — even to its makers |
+| Intermittent reinforcement keeps you pulling | Variable output quality keeps you prompting |
+| Occasionally delivers a jackpot | Occasionally delivers a genuinely brilliant response |
+| Near-misses feel meaningful but are noise | Plausible-sounding wrong answers feel like progress |
+| Designed to be engaging, not to serve you | Optimized for human approval, not for truth |
+| The house sets the odds | The training process sets the priors |
+
+**The limit of this metaphor:** A slot machine has no model of the world — it is pure randomness dressed as reward. AI is doing something more than that: it is compressing and interpolating over real structure. But the behavioral dynamic — the variable reward loop, the opacity, the engagement trap — maps uncomfortably well.
+
+---
+
 ## Contributing
 
 Have a metaphor that clicks? Open a PR. The bar is simple: the table rows should be specific, honest, and a little surprising.
